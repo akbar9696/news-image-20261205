@@ -1,11 +1,11 @@
-# Saturday 5 December 2026 — 25 stories in one image
+# Saturday 5 December 2026 — 31 stories in one image
 
 [![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/akbar9696/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/akbar9696/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 One image that sums up the world's news of **Saturday 5 December 2026**:
-25 stories, 7+ regions, every one first reported on that day.
+31 stories, 6 regions, 12 fields, every one first reported on that day.
 
 ## How it is laid out
 
@@ -20,14 +20,15 @@ One image that sums up the world's news of **Saturday 5 December 2026**:
   summoning Russia's envoy, Macron on hiring the young, the EU
   shielding the ICC, the WMO's El Niño warning, and Russian LNG exports
   up 12.4%.
-- **Bottom:** twelve more stories listed by region, a "By the numbers"
-  panel ($365bn, $350m, 2,700, 136, 65 yrs), and a date-check strip
-  that names the big stories left out on purpose because they were
-  first reported on 4 December — the Sarov blast, US jobs −6,000,
-  Nvidia −8%, Lagarde to the WEF, Kim home from China, the RBI hike,
-  Chess Game 9, the Kuno cheetah cubs, and the Billie Holiday pardon.
+- **Bottom:** eighteen more stories listed by region in two columns, a
+  "By the numbers" strip ($365bn, $350m, 2,700, 136, 65 yrs), and a
+  date-check strip that names the big stories left out on purpose
+  because they were first reported on 4 December — the Sarov blast, US
+  jobs −6,000, Nvidia −8%, Lagarde to the WEF, Kim home from China, the
+  RBI hike, Chess Game 9, the Kuno cheetah cubs, and the Billie Holiday
+  pardon.
 
-## The 25 stories
+## The 31 stories
 
 1. Hezbollah "Day of Rage" spreads; Lebanon PM calls off Qatar trip ·
 2. First US military execution in 65 years, firing squad due 1 p.m. in
@@ -41,15 +42,21 @@ young, don't blame AI · 11. EU prepares shield for the ICC amid US
 sanctions · 12. WMO: El Niño may run on into 2027 · 13. Russian LNG
 exports up 12.4% · 14. Hasina plans return to Bangladesh in early
 December · 15. ADB approves $350m for schools in Bangladesh ·
-16. Amarinder Singh rejoins Congress ahead of Punjab polls ·
-17. Mamata apologises to Bengal voters, warns INDIA bloc · 18. Kashmir
-rain and snow end a long dry spell · 19. Mushtaq Ali final: Baroda
-face Andhra · 20. Stubbs hits 136, best ODI score by a South African
-No. 6 · 21. Suruchi Singh takes bronze at the ISSF World Cup Final ·
-22. Pattinson named the new James Bond · 23. "Raakh" wins best drama
-at the Asian Academy Creative Awards · 24. 87 fossil skulls test six
-models of human evolution · 25. Lee Chang-dong's "Possible Love" earns
-3 Critics' Choice nods.
+16. Nepal: 2,700 still displaced 3 months after floods ·
+17. Amarinder Singh rejoins Congress ahead of Punjab polls ·
+18. Mamata apologises to Bengal voters, warns INDIA bloc · 19. Kashmir
+rain and snow end a long dry spell · 20. SpiceJet asks to pause
+flights 5–10 December · 21. India's forex reserves $699.39bn, up
+$13.16bn on the year · 22. Gagan Narang takes over as Olympic
+Association chief · 23. Mushtaq Ali final: Baroda face Andhra ·
+24. Stubbs hits 136, best ODI score by a South African No. 6 ·
+25. Suruchi Singh takes bronze at the ISSF World Cup Final ·
+26. Pattinson named the new James Bond · 27. "Raakh" wins best drama
+at the Asian Academy Creative Awards · 28. 87 fossil skulls test six
+models of human evolution · 29. Lee Chang-dong's "Possible Love" earns
+3 Critics' Choice nods · 30. Kurds in Turkey face deportation to
+Iran · 31. CBS: Nvidia partner VSTECS linked to Chinese state,
+military.
 
 ## Sources
 
@@ -63,8 +70,8 @@ the date-check strip as deliberately excluded.
 
 - `generate.py` draws the 1024×1024 front page from scratch with
   Pillow (flat drawn pictograms, DejaVu type) and writes `entry.png`
-  (172,917 bytes, sha256
-  `31130de6433c7cba5fec2ae1d4fff4902b61ca632e66f362326e926e687cf9b9`).
+  (175,436 bytes, sha256
+  `e61ff45a6c2b0ad80323ddbea347bb3a942015af3b4a4253155a03089988504d`).
   Deterministic: two runs produce byte-identical output.
 - `main.py` (Python 3.13, standard library only) validates the PNG
   (magic bytes, IHDR + CRC, IEND trailer, 1024×1024, under 1 MiB,
